@@ -1,0 +1,541 @@
+:root {
+    --org-col: #ED3901;
+    --wit: #fff;
+    --blu: #0C64BE;
+}
+
+@font-face {
+    font-family: "GB";
+    src: url(/fonts/Gilroy-ExtraBold.otf);
+}
+
+@font-face {
+    font-family: 'GL';
+    src: url(/fonts/Gilroy-Light.otf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+html,
+body {
+    font-family: GL;
+    /* height: 100%; */
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x:hidden ;
+}
+
+.loder{
+    height: 100vh;
+    width:100%;
+    background-color: black;
+    position: fixed;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.loder h1{
+    font-size: 50px;
+    font-family: GB;
+}
+
+main {
+    width: 100%;
+    position: relative;
+}
+
+.cursor{
+    height: 20px;
+    width: 20px;
+    background: var(--org-col);
+    position: fixed;
+    z-index: 100;
+    border-radius: 50%;
+}
+
+.page-1 {
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    /* keep it behind the scrolling content */
+}
+
+.page-1 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: right;
+}
+
+.blur-page {
+
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    /* was absolute — this is the key fix */
+    /* background-color: rgba(0, 0, 0, 0.381); */
+}
+
+.blur-page nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    color: hsl(0, 0%, 100%);
+}
+
+ nav h1 {
+    font-size: 25px;
+}
+
+
+nav .center-nav {
+    display: flex;
+    gap: 35px;
+}
+
+.center-nav p {
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.center-nav p {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.center-nav p::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background: var(--org-col);
+
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.center-nav p:hover::after {
+  transform: scaleX(1);
+}
+
+.blur-page-1 {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0) 0%,
+            rgba(0, 0, 0, 0) 20%,
+            rgba(0, 0, 0, 0.15) 40%,
+            rgba(0, 0, 0, 0.45) 65%,
+            rgba(0, 0, 0, 0.8) 85%,
+            rgba(0, 0, 0, 1) 100%);
+}
+
+.right-nav {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 4px 10px;
+    text-align: center;
+    border-radius: 100px;
+    color: var(--wit);
+    font-size: 12px;
+    border: none;
+}
+
+.git-btn {
+    background-color: var(--org-col);
+}
+
+.lin-btn {
+    background-color: var(--blu);
+}
+
+.text-area {
+    display: flex;
+    height: 85%;
+    justify-content: flex-end;
+    flex-direction: column;
+    color: white;
+    padding: 10px 20px;
+}
+
+.text-h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow: hidden;
+    line-height: 100px;
+}
+
+.text-area p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.749);
+}
+
+.text-area h3 {
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.669);
+}
+
+.text-h1 h1 {
+    font-size: 105px;
+    font-family: GB;
+
+}
+
+.org {
+    color: var(--org-col);
+}
+
+/* ---------------------page2-------------------- */
+
+.page-2 {
+    height: 100vh;
+    width: 100%;
+    background: black;
+    color: rgba(255, 255, 255, 0.637);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.left-box img {
+    height: 500px;
+}
+
+.right-box {
+    display: flex;
+    margin-top: 200px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.right-box p {
+    font-size: 18px;
+    font-weight: 800;
+    width: 600px;
+}
+
+/* -----------------page3--------------- */
+
+.page-3 {
+    height: 50vh;
+    width: 100%;
+    background-color: black;
+}
+
+.page-3 .scroll-text {
+    color: white;
+    rotate: 5deg;
+    overflow-x: hidden;
+    font-family: GB;
+    background-color: var(--org-col);
+}
+
+.scroll-text h1 {
+    background-color: var(--org-col);
+    font-size: 120px;
+    white-space: nowrap;
+}
+
+.page-4{
+    min-height: 100vh;
+    background: white;
+}
+
+.pro-head{
+    padding: 50px 0px 0px 50px;
+    overflow: hidden;
+    line-height: 110px;
+}
+
+.pro-head h1{
+
+    font-size: 150px;
+    font-family: GB;
+    font-weight: 900;
+}
+
+/* ----------projects------------- */
+
+.projects-section{
+    padding: 50px;
+}
+
+.line{
+    width: 100%;
+    height: 3px;
+    background-color: black;
+}
+
+.project-1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.project-1 img{
+    height: 400px;
+}
+
+.project-1 h2{
+    font-size: 35px;
+    font-family: GB;
+}
+
+.project-1 p{
+    width: 500px;
+    font-size: 18px;
+}
+
+.project-1 button {
+  position: relative;
+  overflow: hidden;
+  padding: 20px 25px;
+  background: transparent;
+  color: black;
+  font-size: 18px;
+  border: 1px solid black;
+  cursor: pointer;
+  transition: color 0.4s ease, border-color 0.4s ease;
+  z-index: 1;
+}
+
+.project-1 button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: black;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.4s ease;
+  z-index: -1;
+}
+
+.project-1 button:hover::before {
+  transform: scaleY(1);
+}
+
+.project-1 button:hover {
+  color: white;
+  border-color: white;
+}
+
+.project-1 .text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.linee{
+    width: 100%;
+    height: 1px;
+    background-color: rgba(0, 0, 0, 0.776);
+}
+
+.w-img{
+    height: 200px;
+}
+
+.page-5{
+    min-height: 100vh;
+    background-color: black;
+}
+
+.skill-head{
+    padding: 50px 0px 0px 50px;
+}
+
+.skill-head h1{
+    color: white;
+    font-family: GB;
+    font-size: 150px;
+    line-height: 115px;
+}
+
+/* ---------------skills page---------------- */
+
+.text-h11{
+    overflow: hidden;
+    display: flex;
+    gap: 10px;
+}
+
+.skills-list{
+    padding: 50px;
+}
+
+/* .line-1{
+    height: 3px;
+    width: 100%;
+    background-color: white;
+} */
+
+.line-1 {
+  width: 100%;
+  height: 2px;
+  background-color: rgba(255, 255, 255, 0.842);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.skills-list h1{
+    font-family: GB;
+    font-size: 70px;
+    color: rgba(255, 255, 255, 0.619);
+}
+
+.skills-list h1:hover{
+    background-color: rgb(16, 14, 14);
+    cursor: pointer;
+    color: white;
+}
+
+.line-2{
+    width: 500px;
+    height: 1px;
+    margin: 10px;
+    background-color: white;
+}
+
+/* -----------------gunala----------- */
+
+.guns{
+    height: 300px;
+    background-color: black;
+}
+
+.gun-1{
+    background: var(--org-col);
+
+}
+
+.gun-1 h1{
+    font-size: 50px;
+    font-family: GB;
+    color: white;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+.gun-2{
+    background: var(--wit);
+    rotate: 10deg;
+    width: 110%;
+}
+.gun-3{
+    background: var(--wit);
+    rotate: -10deg;
+    width: 110%;
+}
+
+.gun-2 h1{
+    font-size: 50px;
+    font-family: GB;
+    color: black;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+.gun-4 h1{
+    font-size: 50px;
+    font-family: GB;
+    color: black;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+.gun-4 {
+    rotate: 10deg;
+    width: 110%;
+}
+
+.page-6{
+    height: 100vh;
+    background-color: wheat;
+    width: 100%;
+}
+
+.info-head{
+    display: flex;
+    gap: 20px;
+    font-family: GB;
+    padding-top: 100px;
+    padding-left: 50px;
+}
+
+.info-head h1{
+    font-size: 90px;
+    color: black;
+}
+
+.introduction-section{
+    padding: 0px 50px 0px 50px;
+}
+
+.introduction-section p{
+    font-family: GL;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.667);
+    font-weight: 900;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* -------------page-7--------------- */
+
+.page-7{
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.358);
+}
+
+.left-foot{
+    width: 60%;
+}
+
+
+.left-foot h1{
+    font-size: 100px;
+    font-family: GB;
+    padding-top: 350px;
+    line-height: 95px;
+    padding-left: 50px;
+}
+.right-foot{
+    padding: 10px;
+    color: rgba(255, 255, 255, 0.603);
+    width: 30%;
+    padding-top: 60px;
+}
+
+.textss{
+    padding-top: 100px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.692);
+}
+
+.textss a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.603);
+}
