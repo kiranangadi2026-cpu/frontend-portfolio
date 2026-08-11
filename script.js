@@ -24,15 +24,15 @@ function gsapYo() {
     //     duration:1
     // })
 
-    tl.from('.loder h1',{
-        y:200,
-        duration:1
+    tl.from('.loder h1', {
+        y: 200,
+        duration: 1
     })
 
-    tl.to('.loder',{
-        y:'-100%',
-        duration:1,
-        delay:1
+    tl.to('.loder', {
+        y: '-100%',
+        duration: 1,
+        delay: 1
     })
 
     tl.from('nav h1', {
@@ -262,71 +262,80 @@ gsap.from(".skills-list h1", {
     }
 });
 
-gsap.to('.gun-1 h1',{
-    transform:"translate(-40%)",
-    duration:5,
-    scrollTrigger:{
-        trigger:'.guns',
-        scroller:'body',
-        start:'top 50%',
-        scrub:1,
-        end:"top 10%"
+gsap.to('.gun-1 h1', {
+    transform: "translate(-40%)",
+    duration: 5,
+    scrollTrigger: {
+        trigger: '.guns',
+        scroller: 'body',
+        start: 'top 50%',
+        scrub: 1,
+        end: "top 10%"
     }
 })
-gsap.to('.gun-2 h1',{
-    transform:"translate(-50%)",
-    scrollTrigger:{
-        trigger:'.guns',
-        scroller:'body',
-        start:'top 50%',
-        scrub:1,
-        end:"top 10%"
+gsap.to('.gun-2 h1', {
+    transform: "translate(-50%)",
+    scrollTrigger: {
+        trigger: '.guns',
+        scroller: 'body',
+        start: 'top 50%',
+        scrub: 1,
+        end: "top 10%"
     }
 })
-gsap.to('.gun-3 h1',{
-    transform:"translate(-20%)",
-    scrollTrigger:{
-        trigger:'.guns',
-        scroller:'body',
-        start:'top 50%',
-        scrub:1,
-        end:"top 10%"
+gsap.to('.gun-3 h1', {
+    transform: "translate(-20%)",
+    scrollTrigger: {
+        trigger: '.guns',
+        scroller: 'body',
+        start: 'top 50%',
+        scrub: 1,
+        end: "top 10%"
     }
 })
-gsap.to('.gun-4 h1',{
-    transform:"translate(-20%)",
-    scrollTrigger:{
-        trigger:'.guns',
-        scroller:'body',
-        start:'top 50%',
-        scrub:1,
-        end:"top 10%"
-    }
-})
-
-gsap.from('.introduction-section p',{
-    opacity:0,
-    duration:1,
-    stagger:1,
-    scrollTrigger:{
-        trigger:'.introduction-section',
-        scroller:'body',
-        start:'top 50%',
-        end:"top 20%",
-        scrub:1
+gsap.to('.gun-4 h1', {
+    transform: "translate(-20%)",
+    scrollTrigger: {
+        trigger: '.guns',
+        scroller: 'body',
+        start: 'top 50%',
+        scrub: 1,
+        end: "top 10%"
     }
 })
 
-    gsap.from('.page-1 img', {
-        scale: 1.5,
-        duration:3,
-        scrollTrigger: {
-            trigger: '.page-7',
-            scroller: 'body',
-            scrub: 1.5,
-            start: 'top 0%',
-            start:'top 50%',
-            end:'top 0%',
-        }
-    })
+gsap.from('.introduction-section p', {
+    opacity: 0,
+    duration: 1,
+    stagger: 1,
+    scrollTrigger: {
+        trigger: '.introduction-section',
+        scroller: 'body',
+        start: 'top 50%',
+        end: "top 20%",
+        scrub: 1
+    }
+})
 
+gsap.from('.page-1 img', {
+    scale: 1.5,
+    duration: 3,
+    scrollTrigger: {
+        trigger: '.page-7',
+        scroller: 'body',
+        scrub: 1.5,
+        start: 'top 0%',
+        start: 'top 50%',
+        end: 'top 0%',
+    }
+})
+gsap.from('.info-head h1', {
+    y: 100,
+    stagger:0.3,
+    scrollTrigger:{
+        trigger:'.info-head h1',
+        scroller:"body",
+        markers:'true',
+        start:'top 80%'
+    }
+})

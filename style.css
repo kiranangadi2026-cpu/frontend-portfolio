@@ -247,10 +247,13 @@ button {
     rotate: 5deg;
     overflow-x: hidden;
     font-family: GB;
+    width: 110%;
+    margin-left: -50px;
     background-color: var(--org-col);
 }
 
 .scroll-text h1 {
+    /* width: 110%; */
     background-color: var(--org-col);
     font-size: 120px;
     white-space: nowrap;
