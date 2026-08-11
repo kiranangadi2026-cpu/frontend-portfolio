@@ -21,7 +21,7 @@ gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 ScrollSmoother.create({
     wrapper: "#smooth-wrapper",
     content: "#smooth-content",
-    smooth: 1,
+    smooth: 2,
     effects: true
 });
 
@@ -114,12 +114,12 @@ function gsapYo() {
     })
 
     gsap.to('.scroll-text h1', {
-        transform: 'translateX(-80%)',
+        transform: 'translateX(-100%)',
         duration: 1,
         scrollTrigger: {
-            trigger: '.page-3',
+            trigger: '.scroll-text h1',
             scroller: 'body',
-            scrub: 4,
+            scrub: 1,
             start: 'top 90%',
             end: 'top 10%'
         }
@@ -347,3 +347,5 @@ gsap.from('.info-head h1', {
         start: 'top 80%'
     }
 })
+
+

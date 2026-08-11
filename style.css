@@ -229,6 +229,12 @@ button {
     align-items: flex-start;
 }
 
+.right-box h2{
+    font-family: GL;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
 .right-box p {
     font-size: 18px;
     font-weight: 800;
@@ -417,7 +423,7 @@ button {
 .line-2 {
     width: 500px;
     height: 1px;
-    margin: 10px;
+    margin: 15px;
     background-color: white;
 }
 
@@ -549,4 +555,28 @@ button {
 .textss a {
     text-decoration: none;
     color: rgba(255, 255, 255, 0.603);
+}
+
+.skills-list img{
+    height: 300px;
+    z-index: 100;
+    position: absolute;
+    right: 100px;
+    opacity: 0;
+}
+
+.skilll{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.skilll:hover{
+    background-color: rgb(25, 24, 24);
+    cursor: pointer;
+}
+
+.skilll:hover img{
+    opacity: 1;
+    transition: ease-in-out 0.3s;
 }
