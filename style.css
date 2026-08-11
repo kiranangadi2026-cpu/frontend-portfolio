@@ -25,12 +25,12 @@ body {
     /* height: 100%; */
     width: 100%;
     box-sizing: border-box;
-    overflow-x:hidden ;
+    overflow-x: hidden;
 }
 
-.loder{
+.loder {
     height: 100vh;
-    width:100%;
+    width: 100%;
     background-color: black;
     position: fixed;
     z-index: 100;
@@ -40,7 +40,7 @@ body {
     color: white;
 }
 
-.loder h1{
+.loder h1 {
     font-size: 50px;
     font-family: GB;
 }
@@ -50,7 +50,7 @@ main {
     position: relative;
 }
 
-.cursor{
+.cursor {
     height: 20px;
     width: 20px;
     background: var(--org-col);
@@ -63,9 +63,9 @@ main {
     height: 100vh;
     width: 100%;
     overflow: hidden;
-    position: fixed;
     top: 0;
     left: 0;
+    position: fixed;
     z-index: -1;
     /* keep it behind the scrolling content */
 }
@@ -73,6 +73,7 @@ main {
 .page-1 img {
     height: 100%;
     width: 100%;
+
     object-fit: cover;
     object-position: right;
 }
@@ -94,7 +95,7 @@ main {
     color: hsl(0, 0%, 100%);
 }
 
- nav h1 {
+nav h1 {
     font-size: 25px;
 }
 
@@ -110,27 +111,27 @@ nav .center-nav {
 }
 
 .center-nav p {
-  position: relative;
-  display: inline-block;
-  cursor: pointer;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
 }
 
 .center-nav p::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -5px;
-  width: 100%;
-  height: 2px;
-  background: var(--org-col);
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background: var(--org-col);
 
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.4s ease;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
 }
 
 .center-nav p:hover::after {
-  transform: scaleX(1);
+    transform: scaleX(1);
 }
 
 .blur-page-1 {
@@ -259,18 +260,18 @@ button {
     white-space: nowrap;
 }
 
-.page-4{
+.page-4 {
     min-height: 100vh;
     background: white;
 }
 
-.pro-head{
+.pro-head {
     padding: 50px 0px 0px 50px;
     overflow: hidden;
     line-height: 110px;
 }
 
-.pro-head h1{
+.pro-head h1 {
 
     font-size: 150px;
     font-family: GB;
@@ -279,96 +280,96 @@ button {
 
 /* ----------projects------------- */
 
-.projects-section{
+.projects-section {
     padding: 50px;
 }
 
-.line{
+.line {
     width: 100%;
     height: 3px;
     background-color: black;
 }
 
-.project-1{
+.project-1 {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 50px;
 }
 
-.project-1 img{
+.project-1 img {
     height: 400px;
 }
 
-.project-1 h2{
+.project-1 h2 {
     font-size: 35px;
     font-family: GB;
 }
 
-.project-1 p{
+.project-1 p {
     width: 500px;
     font-size: 18px;
 }
 
 .project-1 button {
-  position: relative;
-  overflow: hidden;
-  padding: 20px 25px;
-  background: transparent;
-  color: black;
-  font-size: 18px;
-  border: 1px solid black;
-  cursor: pointer;
-  transition: color 0.4s ease, border-color 0.4s ease;
-  z-index: 1;
+    position: relative;
+    overflow: hidden;
+    padding: 20px 25px;
+    background: transparent;
+    color: black;
+    font-size: 18px;
+    border: 1px solid black;
+    cursor: pointer;
+    transition: color 0.4s ease, border-color 0.4s ease;
+    z-index: 1;
 }
 
 .project-1 button::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: black;
-  transform: scaleY(0);
-  transform-origin: bottom;
-  transition: transform 0.4s ease;
-  z-index: -1;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: black;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.4s ease;
+    z-index: -1;
 }
 
 .project-1 button:hover::before {
-  transform: scaleY(1);
+    transform: scaleY(1);
 }
 
 .project-1 button:hover {
-  color: white;
-  border-color: white;
+    color: white;
+    border-color: white;
 }
 
-.project-1 .text{
+.project-1 .text {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-.linee{
+.linee {
     width: 100%;
     height: 1px;
     background-color: rgba(0, 0, 0, 0.776);
 }
 
-.w-img{
+.w-img {
     height: 200px;
 }
 
-.page-5{
+.page-5 {
     min-height: 100vh;
     background-color: black;
 }
 
-.skill-head{
+.skill-head {
     padding: 50px 0px 0px 50px;
 }
 
-.skill-head h1{
+.skill-head h1 {
     color: white;
     font-family: GB;
     font-size: 150px;
@@ -377,13 +378,13 @@ button {
 
 /* ---------------skills page---------------- */
 
-.text-h11{
+.text-h11 {
     overflow: hidden;
     display: flex;
     gap: 10px;
 }
 
-.skills-list{
+.skills-list {
     padding: 50px;
 }
 
@@ -394,26 +395,26 @@ button {
 } */
 
 .line-1 {
-  width: 100%;
-  height: 2px;
-  background-color: rgba(255, 255, 255, 0.842);
-  transform: scaleX(0);
-  transform-origin: left;
+    width: 100%;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.842);
+    transform: scaleX(0);
+    transform-origin: left;
 }
 
-.skills-list h1{
+.skills-list h1 {
     font-family: GB;
     font-size: 70px;
     color: rgba(255, 255, 255, 0.619);
 }
 
-.skills-list h1:hover{
+.skills-list h1:hover {
     background-color: rgb(16, 14, 14);
     cursor: pointer;
     color: white;
 }
 
-.line-2{
+.line-2 {
     width: 500px;
     height: 1px;
     margin: 10px;
@@ -422,17 +423,17 @@ button {
 
 /* -----------------gunala----------- */
 
-.guns{
+.guns {
     height: 300px;
     background-color: black;
 }
 
-.gun-1{
+.gun-1 {
     background: var(--org-col);
 
 }
 
-.gun-1 h1{
+.gun-1 h1 {
     font-size: 50px;
     font-family: GB;
     color: white;
@@ -440,27 +441,29 @@ button {
     text-transform: uppercase;
 }
 
-.gun-2{
+.gun-2 {
     background: var(--wit);
     rotate: 10deg;
     width: 110%;
     margin-left: -30px;
 }
-.gun-3{
+
+.gun-3 {
     margin-left: -30px;
     background: var(--wit);
     rotate: -10deg;
     width: 110%;
 }
 
-.gun-2 h1{
+.gun-2 h1 {
     font-size: 50px;
     font-family: GB;
     color: black;
     white-space: nowrap;
     text-transform: uppercase;
 }
-.gun-4 h1{
+
+.gun-4 h1 {
     font-size: 50px;
     font-family: GB;
     color: black;
@@ -474,14 +477,14 @@ button {
     width: 110%;
 }
 
-.page-6{
+.page-6 {
     min-height: 20vh;
     background-color: wheat;
     width: 100%;
     padding: 20px;
 }
 
-.info-head{
+.info-head {
     display: flex;
     gap: 20px;
     font-family: GB;
@@ -489,16 +492,16 @@ button {
     padding-left: 50px;
 }
 
-.info-head h1{
+.info-head h1 {
     font-size: 90px;
     color: black;
 }
 
-.introduction-section{
+.introduction-section {
     padding: 0px 50px 0px 50px;
 }
 
-.introduction-section p{
+.introduction-section p {
     font-family: GL;
     font-size: 20px;
     color: rgba(0, 0, 0, 0.667);
@@ -509,7 +512,7 @@ button {
 
 /* -------------page-7--------------- */
 
-.page-7{
+.page-7 {
     height: 100vh;
     display: flex;
     justify-content: space-between;
@@ -518,31 +521,32 @@ button {
     background-color: rgba(0, 0, 0, 0.358);
 }
 
-.left-foot{
+.left-foot {
     width: 60%;
 }
 
 
-.left-foot h1{
+.left-foot h1 {
     font-size: 100px;
     font-family: GB;
     padding-top: 350px;
     line-height: 95px;
     padding-left: 50px;
 }
-.right-foot{
+
+.right-foot {
     padding: 10px;
     color: rgba(255, 255, 255, 0.603);
     width: 30%;
     padding-top: 60px;
 }
 
-.textss{
+.textss {
     padding-top: 100px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.692);
 }
 
-.textss a{
+.textss a {
     text-decoration: none;
     color: rgba(255, 255, 255, 0.603);
 }

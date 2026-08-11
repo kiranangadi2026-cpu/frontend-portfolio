@@ -16,6 +16,15 @@ page4.addEventListener('mouseleave', function () {
     cursor.style.backgroundColor = '#ED3901'
 })
 
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
+
+ScrollSmoother.create({
+    wrapper: "#smooth-wrapper",
+    content: "#smooth-content",
+    smooth: 1,
+    effects: true
+});
+
 function gsapYo() {
     let tl = gsap.timeline()
 
@@ -331,11 +340,10 @@ gsap.from('.page-1 img', {
 })
 gsap.from('.info-head h1', {
     y: 100,
-    stagger:0.3,
-    scrollTrigger:{
-        trigger:'.info-head h1',
-        scroller:"body",
-        markers:'true',
-        start:'top 80%'
+    stagger: 0.3,
+    scrollTrigger: {
+        trigger: '.info-head h1',
+        scroller: "body",
+        start: 'top 80%'
     }
 })
