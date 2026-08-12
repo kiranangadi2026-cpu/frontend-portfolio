@@ -484,14 +484,15 @@ gsap.from('.page-1 img', {
 // page-6 background scale/reveal as it enters
 gsap.from(".page-6", {
     scale: 0.95,
-    opacity: 0,
+    // opacity: 0,
     duration: 1.2,
-    ease: "power3.out",
+    // ease: "power3.out",
+    clearProps: "opacity,scale",
     scrollTrigger: {
         trigger: ".page-6",
         start: "top 85%",
-        end: "top 40%",
-        scrub: false,
+        toggleActions: "play none none none",
+        once: true,
     }
 });
 
@@ -516,7 +517,7 @@ gsap.to(".info-head", {
         trigger: ".page-6",
         start: "top bottom",
         end: "bottom top",
-        scrub: 1,
+        // scrub: 1,
     }
 });
 
@@ -547,13 +548,13 @@ gsap.from(".introduction-section p", {
 
 // soft color transition: wheat page-6 blending into black services-page below
 gsap.to(".page-6", {
-    filter: "brightness(0.85)",
+    // filter: "brightness(0.85)",
     ease: "none",
     scrollTrigger: {
         trigger: ".page-6",
         start: "bottom 60%",
         end: "bottom top",
-        scrub: 1,
+        // scrub: 1,
     }
 });
 
