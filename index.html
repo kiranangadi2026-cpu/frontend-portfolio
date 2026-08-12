@@ -29,10 +29,10 @@
                 <nav>
                     <h1>Kiran.</h1>
                     <div class="center-nav">
-                        <p>Home</p>
-                        <p>Projects</p>
-                        <p>About</p>
-                        <p>Services</p>
+                        <p data-target="home">Home</p>
+                        <p data-target="projects-section">Projects</p>
+                        <p data-target="about-section">Skills</p>
+                        <p data-target="services-section">About</p>
                     </div>
                     <div class="right-nav">
                         <a href="https://github.com/kiranangadi2026-cpu"><button class="git-btn"><i
@@ -110,11 +110,17 @@
                     <h1>WE DONT BUILD WEBSITES, WE BUILD EXPERIENCES</h1>
                 </div>
             </div>
-            <div class="page-4">
+            <div class="page-4" id="projects-section">
                 <div class="pro-head">
-                    <h1 class="org">PROJECTS</h1>
-                    <h1>THAT I HAVE</h1>
-                    <h1>WORKED ON.</h1>
+                    <div class="over">
+                        <h1 class="org">PROJECTS</h1>
+                    </div>
+                    <div class="over">
+                        <h1>THAT I HAVE</h1>
+                    </div>
+                    <div class="over">
+                        <h1>WORKED ON.</h1>
+                    </div>
                 </div>
                 <div class="projects-section">
                     <div class="line"></div>
@@ -182,58 +188,84 @@
             </div>
             <div>
                 <div class="blur-page-1"></div>
-                <div class="page-5">
+                <div class="page-5" id="about-section">
                     <div class="skills-section">
                         <div class="skill-head">
-                            <div class="text-h11">
-                                <h1>SKILLS </h1>
-                                <h1>THAT</h1>
+                            <div style="padding-left: 50px;" class="text-h11">
+                                <h1 style="display: none;">SKILLS </h1>
+                                <h1>SKILLS THAT</h1>
                             </div>
                             <div class="text-h11">
                                 <h1>I HAVE </h1>
                                 <h1><span class="org">LEARNT.</span></h1>
                             </div>
                         </div>
+
                         <div class="skills-list">
-                            <div style="background-color: white;" class="line-1"></div>
+                            <div class="sk-line"></div>
 
-                            <div class="skilll">
-                                <h1>HTML</h1>
-                                <img src="https://static.vecteezy.com/system/resources/previews/012/697/299/large_2x/stylized-3d-html-logo-design-free-png.png"
-                                    alt="">
+                            <div class="skill-item">
+                                <div class="skill-num">01</div>
+                                <div class="skill-info">
+                                    <h2>HTML &amp; CSS</h2>
+                                    <p>Building clean, responsive and modern website layouts with strong attention to
+                                        detail.</p>
+                                </div>
+                                <div class="skill-arrow"><i class="ri-arrow-right-up-line"></i></div>
                             </div>
+                            <div class="sk-line"></div>
 
-                            <div style="background-color: white;" class="line-1"></div>
-                            <div class="skilll">
-                                <h1>CSS</h1>
-                                <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-css-logo-3d-icon-png-download-5453030.png"
-                                    alt="">
+                            <div class="skill-item">
+                                <div class="skill-num">02</div>
+                                <div class="skill-info">
+                                    <h2>JavaScript</h2>
+                                    <p>Creating interactive and dynamic web experiences with modern JavaScript.</p>
+                                </div>
+                                <div class="skill-arrow"><i class="ri-arrow-right-up-line"></i></div>
                             </div>
-                            <div style="background-color: white;" class="line-1"></div>
-                            <div class="skilll">
-                                <h1>JS</h1>
-                                <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-javascript-3d-icon-png-download-7577991.png"
-                                    alt="">
-                            </div>
-                            <div style="background-color: white;" class="line-1"></div>
-                            <div class="skilll">
-                                <h1>REACT</h1>
-                                <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-react-3d-icon-png-download-7578010.png"
-                                    alt="">
-                            </div>
-                            <div style="background-color: white;" class="line-1"></div>
-                            <div class="skilll">
-                                <h1>REDUX TOOLKIT</h1>
-                                <img src="./assets/redux.png" alt="">
-                            </div>
-                            <div style="background-color: white;" class="line-1"></div>
-                            <div class="skilll">
-                                <h1>TAILWINDCSS</h1>
-                                <img src="https://cdn3d.iconscout.com/3d/free/thumb/free-tailwind-3d-icon-png-download-7577995.png"
-                                    alt="">
-                            </div>
+                            <div class="sk-line"></div>
 
-                            <div style="background-color: white;" class="line-1"></div>
+                            <div class="skill-item">
+                                <div class="skill-num">03</div>
+                                <div class="skill-info">
+                                    <h2>React.js</h2>
+                                    <p>Building scalable, component-based web applications with React.</p>
+                                </div>
+                                <div class="skill-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="sk-line"></div>
+
+                            <div class="skill-item">
+                                <div class="skill-num">04</div>
+                                <div class="skill-info">
+                                    <h2>Tailwind CSS</h2>
+                                    <p>Developing fast, responsive and consistent user interfaces with Tailwind CSS.</p>
+                                </div>
+                                <div class="skill-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="sk-line"></div>
+
+                            <div class="skill-item">
+                                <div class="skill-num">05</div>
+                                <div class="skill-info">
+                                    <h2>Redux</h2>
+                                    <p>Managing complex application state with predictable and scalable state
+                                        management.</p>
+                                </div>
+                                <div class="skill-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="sk-line"></div>
+
+                            <div class="skill-item">
+                                <div class="skill-num">06</div>
+                                <div class="skill-info">
+                                    <h2>GSAP</h2>
+                                    <p>Creating smooth, engaging animations and interactive scroll experiences with
+                                        GSAP.</p>
+                                </div>
+                                <div class="skill-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                            </div>
+                            <div class="sk-line"></div>
                         </div>
                     </div>
                 </div>
@@ -252,7 +284,7 @@
                     <h1>I am here to build your first intractive website with animations</h1>
                 </div>
             </div>
-            <div class="page-6">
+            <div class="page-6" id="services-section">
                 <div class="info-head" style="overflow: hidden;">
                     <h1><span class="org">INFORMATION</span></h1>
                     <h1> ABOUT</h1>
@@ -284,6 +316,78 @@
                     <div class="line-1"></div>
                 </div>
             </div>
+            <div class="services-page" style="padding-top: 30px;" id="services-section-list">
+                <div class="service-head">
+                    <div style="padding-top: 20px;" class="over">
+                        <h1>WHAT I <span class="org">OFFER.</span></h1>
+                    </div>
+                </div>
+
+                <div class="services-list">
+                    <div class="s-line"></div>
+
+                    <div class="service-item">
+                        <div class="service-num">01</div>
+                        <div class="service-info">
+                            <h2>Frontend Development</h2>
+                            <p>Building responsive and modern websites with clean, scalable frontend code.</p>
+                        </div>
+                        <div class="service-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                    </div>
+                    <div class="s-line"></div>
+
+                    <div class="service-item">
+                        <div class="service-num">02</div>
+                        <div class="service-info">
+                            <h2>React Development</h2>
+                            <p>Creating interactive web applications using React and reusable components.</p>
+                        </div>
+                        <div class="service-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                    </div>
+                    <div class="s-line"></div>
+
+                    <div class="service-item">
+                        <div class="service-num">03</div>
+                        <div class="service-info">
+                            <h2>UI &amp; Landing Pages</h2>
+                            <p>Turning designs and ideas into responsive, visually appealing websites.</p>
+                        </div>
+                        <div class="service-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                    </div>
+                    <div class="s-line"></div>
+
+                    <div class="service-item">
+                        <div class="service-num">04</div>
+                        <div class="service-info">
+                            <h2>GSAP &amp; Web Animations</h2>
+                            <p>Adding smooth, engaging animations and scroll interactions to make websites feel alive.
+                            </p>
+                        </div>
+                        <div class="service-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                    </div>
+                    <div class="s-line"></div>
+
+                    <div class="service-item">
+                        <div class="service-num">05</div>
+                        <div class="service-info">
+                            <h2>Figma to Code</h2>
+                            <p>Converting Figma designs into pixel-perfect, responsive websites.</p>
+                        </div>
+                        <div class="service-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                    </div>
+                    <div class="s-line"></div>
+
+                    <div class="service-item">
+                        <div class="service-num">06</div>
+                        <div class="service-info">
+                            <h2>Website Redesign</h2>
+                            <p>Transforming outdated websites into modern, responsive and interactive experiences.</p>
+                        </div>
+                        <div class="service-arrow"><i class="ri-arrow-right-up-line"></i></div>
+                    </div>
+                    <div class="s-line"></div>
+                </div>
+            </div>
             <div class="page-7">
                 <div class="left-foot">
                     <h1>READY TO WORK WITH YOU, <span class="org">CONNECT.</span></h1>
@@ -293,10 +397,10 @@
                         <p> <a href="https://www.linkedin.com/in/kiran-angadi-159138407/">Linkedin:</a></p>
                     </div>
                     <div class="textss">
-                        <p>Email Id: kiranangadi2006@gmail.com</p>
+                        <p>Email Id: kiranangadi2026@gmail.com</p>
                     </div>
                     <div class="textss">
-                        <p>Contact No. +91 62321 76321</p>
+                        <p>Contact No. +91 62321 XXXXX</p>
                     </div>
 
                     <div class="textss">
