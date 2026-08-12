@@ -673,7 +673,7 @@ button {
 /* -------------page-7--------------- */
 
 .page-7 {
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     justify-content: space-between;
     color: white;
